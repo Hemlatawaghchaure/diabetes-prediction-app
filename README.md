@@ -90,19 +90,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
----
-
-## 🌐 Deployment
-
-You can deploy this app using **Streamlit Cloud**:
-
-1. Push code to GitHub
-2. Go to https://streamlit.io/cloud
-3. Select your repository
-4. Click **Deploy**
-
----
-
 ## ⚠️ Disclaimer
 
 This application is for **educational purposes only** and should not be used for medical diagnosis.

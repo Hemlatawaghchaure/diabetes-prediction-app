@@ -13,7 +13,9 @@ Built using **Logistic Regression** and deployed with **Streamlit** for real-tim
 ## 📸 App Preview
 
 <p align="center">
-  <img src="assets/screenshot.png" width="700"/>
+  <img src="Assets/About.png" width="700"/>
+  <img src="Assets/Home.png" width="700"/>
+  <img src="Assets/Insight.png" width="700"/>
 </p>
 
 ---
